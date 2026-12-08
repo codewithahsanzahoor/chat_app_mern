@@ -266,4 +266,9 @@ dist
 
 .pnp.*
 
-config.bat
+
+# env files (secrets)
+.env
+.env.*
+!.env.example
+!.example.env
